@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Creations | Transformational Life Coaching & Therapy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #6b46c1 0%, #9f7aea 100%);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #6b46c1;
+            transition: width .3s;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+        
+        .mandala {
+            background-image: radial-gradient(circle, #6b46c1 10%, transparent 20%);
+            background-position: 0 0, 10px 10px;
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-purple-600">ATM <span class="text-purple-400">Creations</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-4">
+                        <a href="#home" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-purple-600">Home</a>
+                        <a href="#about" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-purple-600">About</a>
+                        <a href="#services" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-purple-600">Services</a>
+                        <a href="#testimonials" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-purple-600">Testimonials</a>
+                        <a href="#contact" class="nav-link px-3 py-2 text-sm font-medium text-gray-900 hover:text-purple-600">Contact</a>
+                        <a href="#booking" class="px-4 py-2 text-sm font-medium text-white bg-purple-600 rounded-md hover:bg-purple-700 transition">Book Session</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-900 hover:text-white hover:bg-purple-600 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-purple-500" aria-controls="mobile-menu" aria-expanded="false" onclick="toggleMobileMenu()">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-purple-50 rounded-md">Home</a>
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-purple-50 rounded-md">About</a>
+                <a href="#services" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-purple-50 rounded-md">Services</a>
+                <a href="#testimonials" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-purple-50 rounded-md">Testimonials</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-gray-900 hover:bg-purple-50 rounded-md">Contact</a>
+                <a href="#booking" class="block px-3 py-2 text-base font-medium text-white bg-purple-600 rounded-md hover:bg-purple-700 transition">Book Session</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Transform Your Life with ATM Creations</h1>
+                    <p class="text-xl mb-8 opacity-90">Professional guidance for personal growth through life coaching, therapy, and creative expression.</p>
+                    <div class="flex space-x-4">
+                        <a href="#booking" class="px-8 py-3 bg-white text-purple-600 font-medium rounded-lg hover:bg-purple-50 transition">Book a Session</a>
+                        <a href="#services" class="px-8 py-3 border-2 border-white text-white font-medium rounded-lg hover:bg-white hover:text-purple-600 transition">Our Services</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/800x600" alt="Professional therapist in serene office setting with client, demonstrating active listening and compassion" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <img src="https://placehold.co/600x600" alt="Professional therapist with calm demeanor sitting in peaceful counseling environment" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">About ATM Creations</h2>
+                    <p class="text-gray-600 mb-4">ATM Creations is dedicated to helping individuals achieve personal transformation through a unique blend of professional therapy techniques and creative expression.</p>
+                    <p class="text-gray-600 mb-6">Our founder is a certified Life Coach, Counselor, NLP Master Practitioner, Hypnotherapist, and Psychotherapist with over 15 years of experience helping clients overcome challenges and reach their full potential.</p>
+                    <div class="space-y-4">
+                        <div class="flex">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="h-5 w-5 bg-purple-100 rounded-full flex items-center justify-center">
+                                    <svg class="h-3 w-3 text-purple-600" fill="currentColor" viewBox="0 0 12 12">
+                                        <path d="M11.707 5.293a1 1 0 0 0-1.414-1.414L5 8.586 2.707 6.293a1 1 0 0 0-1.414 1.414l3 3a1 1 0 0 0 1.414 0l6-6z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-gray-600">Certified professional with multiple accreditations</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="h-5 w-5 bg-purple-100 rounded-full flex items-center justify-center">
+                                    <svg class="h-3 w-3 text-purple-600" fill="currentColor" viewBox="0 0 12 12">
+                                        <path d="M11.707 5.293a1 1 0 0 0-1.414-1.414L5 8.586 2.707 6.293a1 1 0 0 0-1.414 1.414l3 3a1 1 0 0 0 1.414 0l6-6z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-gray-600">Holistic approach combining traditional and creative therapies</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="h-5 w-5 bg-purple-100 rounded-full flex items-center justify-center">
+                                    <svg class="h-3 w-3 text-purple-600" fill="currentColor" viewBox="0 0 12 12">
+                                        <path d="M11.707 5.293a1 1 0 0 0-1.414-1.414L5 8.586 2.707 6.293a1 1 0 0 0-1.414 1.414l3 3a1 1 0 0 0 1.414 0l6-6z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-gray-600">Proven track record of client success stories</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Professional Services</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Comprehensive therapeutic and coaching services tailored to your personal growth needs.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Life Coaching -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-hands-helping text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Life Coaching</h3>
+                    <p class="text-gray-600 text-center mb-4">Personalized coaching to help you set and achieve meaningful goals, overcome obstacles, and create the life you desire.</p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Clarify vision and purpose</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Develop actionable strategies</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Accountability and support</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Counseling -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-comments text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Professional Counseling</h3>
+                    <p class="text-gray-600 text-center mb-4">Supportive counseling to help navigate life's challenges, emotional difficulties, and relationship issues.</p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Stress and anxiety management</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Depression support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Relationship counseling</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Life Skills Training -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-tools text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Life Skills Training</h3>
+                    <p class="text-gray-600 text-center mb-4">Develop essential skills for personal and professional success through practical training and guidance.</p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Communication skills</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Emotional intelligence</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Time and stress management</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- NLP -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-brain text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">NLP Master Practitioner</h3>
+                    <p class="text-gray-600 text-center mb-4">Harness the power of Neuro-Linguistic Programming to create rapid, lasting behavioral change.</p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Change limiting beliefs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Enhance communication skills</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Achieve peak performance</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Hypnotherapy -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-eye text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Hypnotherapy</h3>
+                    <p class="text-gray-600 text-center mb-4">Access your subconscious mind to overcome challenges, break habits, and facilitate healing.</p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Stop smoking/weight management</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Anxiety and phobia relief</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Pain management</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Psychotherapy -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-heart text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Psychotherapy</h3>
+                    <p class="text-gray-600 text-center mb-4">Professional therapy to address mental health concerns and promote emotional wellbeing.</p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Trauma therapy</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Cognitive behavioral therapy</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-purple-500 mt-1 mr-2"></i>
+                            <span>Personal growth and healing</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mandala Art Section -->
+    <section class="py-16 bg-purple-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-6">Mandala Art Therapy</h2>
+                    <p class="text-xl mb-6">Experience the healing power of creative expression through our unique Mandala art sessions.</p>
+                    <p class="mb-6">Mandala, meaning "circle" in Sanskrit, represents wholeness and the cosmic order. Our Mandala art therapy combines artistic expression with therapeutic techniques to promote:</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3"></i>
+                            <span>Stress reduction and relaxation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3"></i>
+                            <span>Emotional balance and self-discovery</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3"></i>
+                            <span>Enhanced focus and mindfulness</span>
+                        </li>
+                    </ul>
+                    <a href="#booking" class="inline-block px-6 py-3 bg-white text-purple-600 font-medium rounded-lg hover:bg-purple-100 transition">Explore Mandala Therapy</a>
+                </div>
+                <div class="md:w-1/2 md:pl-10 flex justify-center">
+                    <div class="relative">
+                        <img src="https://placehold.co/500x500" alt="Vibrant hand-painted mandala artwork showing intricate geometric patterns in therapeutic session" class="rounded-lg shadow-2xl w-full max-w-md">
+                        <div class="absolute -inset-4 z-[-1]">
+                            <div class="w-full h-full rounded-lg mandala opacity-20"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Client Testimonials</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Hear from people who have transformed their lives with our guidance.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-gray-50 p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/80x80" alt="Smiling middle-aged female client looking happy and confident after therapy sessions" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-semibold">Sarah Johnson
